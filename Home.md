@@ -1,9 +1,7 @@
 <h3 align="center"><img src="https://user-images.githubusercontent.com/54115104/177413493-61ef4ce7-9b65-4d5e-bfbd-882d193c7d33.png" alt="logo" height="250px"></h3>
 
 <p align="center">
-    <b>Fishnet</b><br>
-    <br>
-    <a href="https://www.codefactor.io/repository/github/entysec/fishnet"><img src="https://www.codefactor.io/repository/github/entysec/fishnet/badge" alt="CodeFactor" /></a><br>
+    <b>Fishnet Framework</b><br>
     <br>
     Powerful advanced web platform for
     <br>collaboration and automated penetration testing.
