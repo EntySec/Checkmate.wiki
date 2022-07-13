@@ -11,3 +11,4 @@
 
 - [[Installation]]
 - [[Using Fishnet]]
+- [[Fishnet Plugins]]
