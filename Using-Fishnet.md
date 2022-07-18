@@ -4,7 +4,7 @@ So, the main question is - How to start working with Fishnet? We have an answer,
 
 Let's look at command-line options that are available in Fishnet.
 
-> fnet
+> fnet -h
 
 ```
 usage: fnet [-h] [-a ADDRESS] [-m] [--db-username DB_USERNAME]
