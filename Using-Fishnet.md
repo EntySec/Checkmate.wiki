@@ -28,10 +28,12 @@ optional arguments:
   --db-name DB_NAME     MySQL database name.
 ```
 
-So, as you can see, in order to start Fishnet, we need to connect it to our database and migrate.
+So, as you can see, in order to start Fishnet, we need to connect it to our database and migrate. This command will also create `config.yml` file in the `~/.fishnet/`, so you won't need to pass database parameters through command-line again.
 
-> fnet --db-username root --db-password <password> --db-host 127.0.0.1 --db-port 3306 --db-name fishnet -m
+> sudo fnet --db-username root --db-password <password> --db-host 127.0.0.1 --db-port 3306 --db-name fishnet -m
 
 After this, lets start the interface.
 
-> fnet --db-username root --db-password yourpasswd --db-host 127.0.0.1 --db-port 3306 --db-name fishnet
+> sudo fnet
+
+**NOTE:** Use `sudo` before `fnet` or execute it as root due to the fact that some Fishnet features require superuser permissions (database access, network scanning, bluetooth analysis, etc.)
