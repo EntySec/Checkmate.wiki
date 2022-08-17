@@ -14,20 +14,12 @@ On most Unix-like operating systems like Linux, python is pre-installed, and you
 apt-get install -y python3 python3-pip
 ```
 
-## Install Fishnet
-
-This command should be used to install the latest stable release version of Fishnet Framework.
-
-```shell
-pip3 install git+https://github.com/EntySec/Fishnet
-```
-
 ## Install MySQL
 
 On most Unix-like operating systems like Linux, python is pre-installed, and you do not need to install it manually. For apt-based Unix-like operating systems, you can use these commands to install mysql.
 
 ```shell
-apt-get install -y mysql
+apt-get install -y mysql libmysqlclient-dev
 ```
 
 ## Set up MySQL
@@ -39,6 +31,14 @@ Here is a guide about how to set up MySQL client and database.
     * `SET PASSWORD FOR 'root'@'localhost' = PASSWORD('<password>');`
     * `FLUSH PRIVILEGES;`
     * `create database fishnet;`
+
+## Install Fishnet
+
+This command should be used to install the latest stable release version of Fishnet Framework.
+
+```shell
+pip3 install git+https://github.com/EntySec/Fishnet
+```
 
 ## Conclusion
 
